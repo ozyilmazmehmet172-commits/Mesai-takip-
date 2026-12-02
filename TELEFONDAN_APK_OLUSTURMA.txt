@@ -1,0 +1,27 @@
+MESAI TAKIP - TELEFONDAN APK OLUSTURMA
+
+Bu proje GitHub Actions ile APK olusturacak sekilde hazirlandi.
+Bilgisayara Android Studio kurman gerekmez. GitHub hesabina ihtiyacin var.
+
+1) ZIP dosyasini telefona indir ve cikart.
+2) Tarayicidan https://github.com adresine girip oturum ac.
+3) New repository sec. Adi: MesaiTakip. Public veya Private olabilir.
+4) Projedeki tum dosyalari (gizli .github klasoru dahil) repository ana dizinine yukle.
+   Dizin yapisi soyle olmali:
+   - .github/workflows/android.yml
+   - app/
+   - build.gradle
+   - settings.gradle
+5) GitHub'da repository sayfasinda Actions sekmesine gir.
+6) "Android APK Build" akisina dokun. Ilk yuklemede workflow'u etkinlestirmen istenirse onayla.
+7) "Run workflow" secenegini kullan. (Dosyalari main dalina yuklediysen push ile de otomatik baslar.)
+8) Islem yesil tik ile tamamlaninca ilgili calistirmayi ac.
+9) Sayfanin altindaki Artifacts bolumunden "MesaiTakip-debug-apk" dosyasini indir.
+10) ZIP'i telefonda cikart. app-debug.apk dosyasina dokunup yukle.
+    Android sorarsa tarayici/dosya yoneticisi icin "Bilinmeyen uygulamalari yukle" izni ver.
+
+NOTLAR
+- Bu bir debug APK'dir; kendi telefonuna kurup denemek icindir.
+- APK ilk derlemede Android SDK bilesenlerini indirir; GitHub Actions birkac dakika surebilir.
+- Yukleme sirasinda Android'in guvenlik uyarilarini dikkatle oku.
+- Uygulama verileri telefonun uygulama depolamasinda tutulur. Uygulamayi kaldirirsan kayitlar silinebilir.
